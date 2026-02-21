@@ -1,0 +1,43 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 600px 1fr;
+    grid-template-rows: 1fr 525px 1fr;
+    grid-template-areas: 
+        "a a a"
+        "b1 b2 b3"
+        "c c c"
+    ;
+    gap: 10px;
+    height: 100vh;
+}
+
+.item {
+    display: flex;
+    background-color: gray;
+    align-items: center;
+    justify-content: center;
+}
+
+.a {
+    grid-area: a;
+}
+
+.b1 {
+    grid-area: b1;
+}
+
+.b2 {
+    grid-area: b2;
+}
+
+.b3 {
+    grid-area: b3;
+}
+
+.c {
+    grid-area: c;
+}
